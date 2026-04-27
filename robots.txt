@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exquisite-empanada-2b4442.netlify.app/sitemap.xml
